@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "text": "The Board approved the 2025 operating budget.",
+    "expected_decisions": [
+      {
+        "decision_text": "Approved the 2025 operating budget"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "text": "The Board discussed expansion into Asia but made no formal decision.",
+    "expected_decisions": []
+  },
+  {
+    "id": 3,
+    "text": "The Board approved the acquisition of ABC Ltd and appointed Jane Smith as CFO.",
+    "expected_decisions": [
+      { "decision_text": "Approved the acquisition of ABC Ltd" },
+      { "decision_text": "Appointed Jane Smith as CFO" }
+    ]
+  },
+  {
+    "id": 4,
+    "text": "It was suggested that the budget be revised.",
+    "expected_decisions": []
+  }
+]
